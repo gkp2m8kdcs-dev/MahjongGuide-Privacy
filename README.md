@@ -1,0 +1,1 @@
+# MahjongGuide-Privacy
