@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>MahjongGuide — Legal</title>
+    <style>
+      :root {
+        --bg0: #070a12;
+        --bg1: #0b1020;
+        --card: rgba(255, 255, 255, 0.06);
+        --card2: rgba(255, 255, 255, 0.08);
+        --stroke: rgba(255, 255, 255, 0.14);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.68);
+        --muted2: rgba(255, 255, 255, 0.54);
+        --accent: #7b7dff;
+        --accent2: #33d6ff;
+        --shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+        --radius: 18px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        margin: 0;
+        color: var(--text);
+        font: 15px/1.55 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+          "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        background: radial-gradient(1100px 700px at 20% 10%, rgba(123, 125, 255, 0.25), transparent 55%),
+          radial-gradient(900px 600px at 80% 20%, rgba(51, 214, 255, 0.2), transparent 60%),
+          radial-gradient(700px 700px at 55% 85%, rgba(123, 125, 255, 0.16), transparent 55%),
+          linear-gradient(180deg, var(--bg0), var(--bg1));
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 44px 20px 60px;
+      }
+
+      .hero {
+        padding: 24px 22px;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.04));
+        border: 1px solid var(--stroke);
+        border-radius: calc(var(--radius) + 6px);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .title {
+        font-size: 22px;
+        letter-spacing: 0.2px;
+        margin: 0;
+      }
+
+      .sub {
+        margin: 6px 0 0;
+        color: var(--muted);
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 12px;
+        border-radius: 999px;
+        border: 1px solid rgba(123, 125, 255, 0.34);
+        background: linear-gradient(180deg, rgba(123, 125, 255, 0.22), rgba(123, 125, 255, 0.08));
+        color: rgba(255, 255, 255, 0.88);
+        font-size: 13px;
+        white-space: nowrap;
+      }
+
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 99px;
+        background: linear-gradient(180deg, var(--accent2), var(--accent));
+        box-shadow: 0 0 0 4px rgba(123, 125, 255, 0.14);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 14px;
+      }
+
+      @media (min-width: 820px) {
+        .grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .card {
+        padding: 18px 18px 16px;
+        border-radius: var(--radius);
+        background: linear-gradient(180deg, var(--card2), var(--card));
+        border: 1px solid var(--stroke);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+      }
+
+      .card h2 {
+        margin: 0 0 6px;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      .card p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .cta {
+        margin-top: 14px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 14px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(255, 255, 255, 0.08);
+        transition: transform 120ms ease, background 120ms ease, border-color 120ms ease;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+      }
+
+      .button:hover {
+        transform: translateY(-1px);
+        border-color: rgba(255, 255, 255, 0.22);
+        background: rgba(255, 255, 255, 0.1);
+      }
+
+      .button.primary {
+        border-color: rgba(123, 125, 255, 0.38);
+        background: linear-gradient(180deg, rgba(123, 125, 255, 0.28), rgba(123, 125, 255, 0.12));
+      }
+
+      .fineprint {
+        margin-top: 18px;
+        color: var(--muted2);
+        font-size: 12.5px;
+      }
+
+      .sep {
+        height: 1px;
+        background: rgba(255, 255, 255, 0.12);
+        margin: 18px 0 14px;
+      }
+
+      .footer {
+        display: flex;
+        gap: 10px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        color: var(--muted2);
+        font-size: 12.5px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero" aria-label="MahjongGuide Legal">
+        <div class="brand">
+          <div>
+            <h1 class="title">MahjongGuide</h1>
+            <p class="sub">Premium OCR and hand intelligence. On-device. Private by default.</p>
+          </div>
+          <div class="badge"><span class="dot" aria-hidden="true"></span><span>No account • No tracking</span></div>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h2>Privacy First</h2>
+            <p>Images and hand analysis are processed on-device and stored only when you choose to save to Vault.</p>
+          </div>
+          <div class="card">
+            <h2>Legal</h2>
+            <p>Read our policy documents before using the app. This page is intended for App Store compliance.</p>
+          </div>
+        </div>
+        <div class="cta">
+          <a class="button primary" href="./privacy.html" rel="noopener">Privacy Policy</a>
+          <a class="button" href="mailto:canankaynarcas@icloud.com" rel="noopener">Contact Support</a>
+        </div>
+        <div class="sep"></div>
+        <div class="footer">
+          <div>© <span id="year"></span> MahjongGuide</div>
+          <div>Last updated: 2026-07-01</div>
+        </div>
+      </section>
+    </main>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="robots" content="index,follow" />
+    <title>MahjongGuide — Privacy Policy</title>
+    <style>
+      :root {
+        --bg0: #070a12;
+        --bg1: #0b1020;
+        --card: rgba(255, 255, 255, 0.06);
+        --card2: rgba(255, 255, 255, 0.08);
+        --stroke: rgba(255, 255, 255, 0.14);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.7);
+        --muted2: rgba(255, 255, 255, 0.55);
+        --accent: #7b7dff;
+        --accent2: #33d6ff;
+        --shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+        --radius: 18px;
+        --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        margin: 0;
+        color: var(--text);
+        font: 15px/1.65 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+          "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        background: radial-gradient(1100px 700px at 20% 10%, rgba(123, 125, 255, 0.24), transparent 55%),
+          radial-gradient(900px 600px at 80% 20%, rgba(51, 214, 255, 0.2), transparent 60%),
+          radial-gradient(700px 700px at 55% 85%, rgba(123, 125, 255, 0.16), transparent 55%),
+          linear-gradient(180deg, var(--bg0), var(--bg1));
+      }
+
+      a {
+        color: rgba(255, 255, 255, 0.92);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 34px 20px 70px;
+      }
+
+      .top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 14px;
+      }
+
+      .back {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      .back:hover {
+        border-color: rgba(255, 255, 255, 0.22);
+        background: rgba(255, 255, 255, 0.08);
+        text-decoration: none;
+      }
+
+      .panel {
+        padding: 22px 22px 20px;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.04));
+        border: 1px solid var(--stroke);
+        border-radius: calc(var(--radius) + 6px);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 22px;
+        letter-spacing: 0.2px;
+      }
+
+      .meta {
+        margin: 8px 0 0;
+        color: var(--muted);
+        font-size: 13.5px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 12px;
+        padding: 10px 12px;
+        border-radius: 999px;
+        border: 1px solid rgba(123, 125, 255, 0.34);
+        background: linear-gradient(180deg, rgba(123, 125, 255, 0.22), rgba(123, 125, 255, 0.08));
+        color: rgba(255, 255, 255, 0.88);
+        font-size: 13px;
+      }
+
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 99px;
+        background: linear-gradient(180deg, var(--accent2), var(--accent));
+        box-shadow: 0 0 0 4px rgba(123, 125, 255, 0.14);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 14px;
+      }
+
+      @media (min-width: 860px) {
+        .grid {
+          grid-template-columns: 1.4fr 0.6fr;
+        }
+      }
+
+      .content {
+        padding: 18px 18px 14px;
+        border-radius: var(--radius);
+        background: linear-gradient(180deg, var(--card2), var(--card));
+        border: 1px solid var(--stroke);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+      }
+
+      .content h2 {
+        margin: 18px 0 6px;
+        font-size: 15px;
+        letter-spacing: 0.2px;
+      }
+
+      .content h2:first-of-type {
+        margin-top: 4px;
+      }
+
+      .content p {
+        margin: 0 0 10px;
+        color: var(--muted);
+      }
+
+      .content ul {
+        margin: 0 0 12px;
+        padding-left: 18px;
+        color: var(--muted);
+      }
+
+      .content li {
+        margin: 4px 0;
+      }
+
+      .toc {
+        padding: 18px 18px 14px;
+        border-radius: var(--radius);
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.04));
+        border: 1px solid var(--stroke);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        position: sticky;
+        top: 16px;
+        align-self: start;
+      }
+
+      .toc h3 {
+        margin: 0 0 8px;
+        font-size: 13px;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      .toc a {
+        display: block;
+        padding: 8px 10px;
+        border-radius: 10px;
+        border: 1px solid transparent;
+        color: rgba(255, 255, 255, 0.84);
+      }
+
+      .toc a:hover {
+        text-decoration: none;
+        border-color: rgba(255, 255, 255, 0.14);
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      .callout {
+        margin: 12px 0 14px;
+        padding: 12px 12px;
+        border-radius: 14px;
+        border: 1px solid rgba(51, 214, 255, 0.25);
+        background: linear-gradient(180deg, rgba(51, 214, 255, 0.12), rgba(51, 214, 255, 0.05));
+        color: rgba(255, 255, 255, 0.84);
+      }
+
+      code {
+        font-family: var(--mono);
+        font-size: 13px;
+        padding: 1px 6px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        color: rgba(255, 255, 255, 0.88);
+        white-space: nowrap;
+      }
+
+      .sep {
+        height: 1px;
+        background: rgba(255, 255, 255, 0.12);
+        margin: 14px 0;
+      }
+
+      .fineprint {
+        margin-top: 14px;
+        color: var(--muted2);
+        font-size: 12.5px;
+      }
+
+      .langTitle {
+        margin-top: 22px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        font-size: 14px;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.78);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="top">
+        <a class="back" href="./index.html" rel="noopener">
+          <span aria-hidden="true">←</span>
+          <span>Legal Home</span>
+        </a>
+        <div class="pill"><span class="dot" aria-hidden="true"></span><span>On-device processing • No tracking</span></div>
+      </div>
+
+      <section class="panel" aria-label="Privacy Policy Header">
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          Product: MahjongGuide (iOS App) · Effective date: 2026-07-01 · Contact:
+          <a href="mailto:canankaynarcas@icloud.com" rel="noopener">canankaynarcas@icloud.com</a>
+        </p>
+      </section>
+
+      <section class="grid" aria-label="Privacy Policy Content">
+        <article class="content">
+          <div class="callout">
+            Summary: We do not run ads, do not track you, and do not require an account. Image recognition and analysis
+            are performed on your device. Data is stored locally unless you choose to share/export it.
+          </div>
+
+          <h2 id="scope">1. Scope</h2>
+          <p>
+            This Privacy Policy explains how MahjongGuide (“we”, “our”, “the app”) handles information when you use
+            the app, including features such as OCR-based hand recognition, analysis, and the Vault.
+          </p>
+
+          <h2 id="data-we-handle">2. Information We Handle</h2>
+          <p>MahjongGuide is designed to work without collecting personal data on our servers.</p>
+          <ul>
+            <li>
+              <strong>Images you import or capture</strong>: You may import photos from your library or capture images
+              using the camera for analysis.
+            </li>
+            <li>
+              <strong>Analysis results and Vault entries</strong>: If you choose to save results, the app stores analysis
+              output and (optionally) associated images locally on your device.
+            </li>
+            <li>
+              <strong>Optional exports</strong>: You may export or save generated content to your photo library or share
+              it using system share sheets.
+            </li>
+          </ul>
+
+          <h2 id="permissions">3. Device Permissions</h2>
+          <p>The app may request the following permissions, only to enable the features you explicitly use:</p>
+          <ul>
+            <li><strong>Camera</strong>: to capture Mahjong layouts for analysis.</li>
+            <li><strong>Photo Library (Read)</strong>: to import images for analysis.</li>
+            <li><strong>Photo Library (Add)</strong>: to save exports (e.g., summary cards) when you choose to do so.</li>
+          </ul>
+
+          <h2 id="processing">4. How We Process Information</h2>
+          <ul>
+            <li>
+              <strong>On-device OCR and recognition</strong>: Image recognition uses Apple system frameworks (such as
+              Vision) and runs on your device.
+            </li>
+            <li><strong>No account required</strong>: we do not ask for names, phone numbers, or account credentials.</li>
+            <li><strong>No analytics SDKs</strong>: the app does not embed third-party analytics or advertising SDKs.</li>
+          </ul>
+
+          <h2 id="storage">5. Data Storage and Retention</h2>
+          <p>
+            Data is stored locally on your device (for example, within the app’s application support directory). This
+            may include saved Vault entries and images you chose to keep.
+          </p>
+          <ul>
+            <li>You can delete Vault items from within the app.</li>
+            <li>Deleting the app typically removes locally stored data from the device.</li>
+          </ul>
+
+          <h2 id="sharing">6. Sharing and Disclosure</h2>
+          <p>We do not sell or rent your personal information. We do not receive your analysis images by default.</p>
+          <ul>
+            <li>
+              <strong>User-initiated sharing</strong>: If you choose to share exports, iOS may send content to the
+              destination app/service you select. Their privacy practices apply.
+            </li>
+            <li>
+              <strong>External links</strong>: If the app opens a web page (e.g., legal links), the website operator may
+              collect standard web logs.
+            </li>
+          </ul>
+
+          <h2 id="security">7. Security</h2>
+          <p>
+            We take reasonable measures to keep local data safe. However, no method of storage is 100% secure. We
+            recommend using a device passcode and keeping iOS up to date.
+          </p>
+
+          <h2 id="children">8. Children</h2>
+          <p>
+            MahjongGuide is not directed to children under 13. We do not knowingly collect personal information from
+            children.
+          </p>
+
+          <h2 id="changes">9. Changes to This Policy</h2>
+          <p>
+            We may update this policy to reflect product changes or legal requirements. We will revise the “Effective
+            date” above when changes are published.
+          </p>
+
+          <h2 id="contact">10. Contact</h2>
+          <p>
+            Questions or requests:
+            <a href="mailto:canankaynarcas@icloud.com" rel="noopener">canankaynarcas@icloud.com</a>.
+          </p>
+
+          <div class="langTitle">Chinese / 中文</div>
+
+          <div class="callout">
+            摘要：我们不投放广告、不进行用户追踪、也不要求注册账号。图片识别与分析在设备端完成。除非你主动导出/分享，否则数据只保存在本机。
+          </div>
+
+          <h2 id="cn-scope">1. 适用范围</h2>
+          <p>
+            本隐私政策说明 MahjongGuide（“我们”“本应用”）在你使用本应用（包含 OCR 识别、向听/牌理分析、Vault 牌谱仓库等功能）时如何处理信息。
+          </p>
+
+          <h2 id="cn-data">2. 我们处理的信息</h2>
+          <p>MahjongGuide 以“本地优先”为目标设计，默认不在服务器端收集你的个人信息。</p>
+          <ul>
+            <li><strong>你导入或拍摄的图片</strong>：用于识别与分析。</li>
+            <li><strong>分析结果与 Vault 条目</strong>：当你选择保存时，分析结果及相关图片会保存在你的设备本地。</li>
+            <li><strong>导出内容</strong>：当你选择导出/保存到相册或分享时，内容会按 iOS 的系统能力交付到你选择的目的地。</li>
+          </ul>
+
+          <h2 id="cn-permissions">3. 权限说明</h2>
+          <p>本应用可能会请求以下权限，仅用于你主动使用的功能：</p>
+          <ul>
+            <li><strong>相机</strong>：用于拍摄牌局布局图片并进行识别分析。</li>
+            <li><strong>相册读取</strong>：用于从相册导入图片进行识别分析。</li>
+            <li><strong>相册写入</strong>：用于将你选择导出的内容保存到相册。</li>
+          </ul>
+
+          <h2 id="cn-processing">4. 信息如何被处理</h2>
+          <ul>
+            <li><strong>设备端处理</strong>：识别与 OCR 依赖 Apple 系统框架（如 Vision），在你的设备上执行。</li>
+            <li><strong>无需账号</strong>：不要求提供姓名、手机号、账号密码等信息。</li>
+            <li><strong>无第三方统计与广告 SDK</strong>：本应用不内置第三方广告或统计 SDK。</li>
+          </ul>
+
+          <h2 id="cn-storage">5. 存储与保留</h2>
+          <p>
+            数据会保存在你的设备本地（例如应用的 Application Support 目录中），可能包含 Vault 条目与相关图片数据。
+          </p>
+          <ul>
+            <li>你可以在应用内删除 Vault 内容。</li>
+            <li>卸载应用通常会移除设备上的本地数据。</li>
+          </ul>
+
+          <h2 id="cn-sharing">6. 共享与披露</h2>
+          <p>我们不会出售或出租你的个人信息。默认情况下，我们不会收到你的识别图片或分析结果。</p>
+          <ul>
+            <li><strong>你主动的分享/导出</strong>：当你使用系统分享或导出时，内容会交由你选择的目标应用/服务处理，其隐私政策适用。</li>
+            <li><strong>外部链接</strong>：当应用打开外部网页（如隐私政策链接）时，网站运营方可能会收集常规网络日志。</li>
+          </ul>
+
+          <h2 id="cn-security">7. 安全</h2>
+          <p>
+            我们采取合理措施保护本地数据安全，但任何存储方式都无法保证绝对安全。建议为设备设置锁屏密码并保持 iOS 更新。
+          </p>
+
+          <h2 id="cn-children">8. 未成年人</h2>
+          <p>本应用不面向 13 岁以下儿童，我们不会在明知的情况下收集儿童个人信息。</p>
+
+          <h2 id="cn-changes">9. 政策更新</h2>
+          <p>我们可能会根据产品变化或法律要求更新本政策，并在发布时更新顶部的生效日期。</p>
+
+          <h2 id="cn-contact">10. 联系我们</h2>
+          <p>
+            如有问题或请求，请联系：
+            <a href="mailto:canankaynarcas@icloud.com" rel="noopener">canankaynarcas@icloud.com</a>。
+          </p>
+
+          <div class="sep"></div>
+          <div class="fineprint">
+            Notes: This policy is provided for transparency and App Store compliance. For technical details about local
+            storage, the app stores state in a local JSON file within the app sandbox (e.g., <code>app-state.json</code>).
+          </div>
+        </article>
+
+        <aside class="toc" aria-label="Table of Contents">
+          <h3>Contents</h3>
+          <a href="#scope">1. Scope</a>
+          <a href="#data-we-handle">2. Information</a>
+          <a href="#permissions">3. Permissions</a>
+          <a href="#processing">4. Processing</a>
+          <a href="#storage">5. Storage</a>
+          <a href="#sharing">6. Sharing</a>
+          <a href="#security">7. Security</a>
+          <a href="#children">8. Children</a>
+          <a href="#changes">9. Changes</a>
+          <a href="#contact">10. Contact</a>
+          <div class="sep"></div>
+          <a href="#cn-scope">中文：适用范围</a>
+          <a href="#cn-data">中文：信息</a>
+          <a href="#cn-permissions">中文：权限</a>
+          <a href="#cn-processing">中文：处理方式</a>
+          <a href="#cn-storage">中文：存储</a>
+          <a href="#cn-sharing">中文：共享</a>
+          <a href="#cn-security">中文：安全</a>
+          <a href="#cn-children">中文：未成年人</a>
+          <a href="#cn-changes">中文：更新</a>
+          <a href="#cn-contact">中文：联系我们</a>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>
